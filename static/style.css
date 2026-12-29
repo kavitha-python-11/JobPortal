@@ -1,0 +1,56 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    padding: 15px 0;
+}
+
+/* Main Heading */
+h1 {
+    color: #1d3557;
+    font-size: 40px;
+}
+
+/* Search Section */
+.container {
+    max-width: 1200px;
+}
+
+/* Input Fields */
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: 500;
+}
+
+/* Job Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Latest Jobs Heading */
+h2 {
+    color: #1d3557;
+}
+
+/* Footer spacing */
+footer {
+    margin-top: 40px;
+}
